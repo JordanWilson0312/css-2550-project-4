@@ -1,0 +1,54 @@
+/* 
+Added this light theme since the main.css is dark
+Toggling to this page also moves the sidebar to the top of the page below the header
+*/
+
+body {
+  background: #f9f9f9;
+  color: #111;
+}
+
+header {
+  background: #ffffff;
+  border-bottom: 2px solid #ccc;
+  color: #111;
+}
+
+footer {
+  background: #ffffff;
+  border-top: 2px solid #ccc;
+  color: #111;
+}
+
+aside {
+  background: #f0f0f0;
+  border-right: 2px solid #ccc;
+}
+
+nav a {
+  background: #e0e0e0;
+  color: #111;
+}
+
+nav a:hover {
+  background: #d4d4d4;
+}
+
+.faction-img, .center-img {
+  border: 1px solid #ccc;
+}
+.container {
+  grid-template-columns: 1fr;
+  grid-template-rows: auto auto 1fr auto;
+}
+
+aside {
+  grid-column: 1 / -1;
+  border-right: none;
+  border-bottom: 2px solid #ccc;
+}
+
+nav {
+  flex-direction: row;
+  justify-content: space-around;
+}
